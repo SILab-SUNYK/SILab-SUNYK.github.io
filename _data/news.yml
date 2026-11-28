@@ -1,3 +1,10 @@
+- date: "2026-11-18"
+  display_date: "18 NOV 2026"
+  category: Recognition
+  title: "Congratulations to our 2026 SUNY Korea Research Award winners!"
+  details: "Three SIL teams received awards at the 2026 SUNY Korea Research Challenge: Oleksii and Jaemin earned the Graduate Presidential Research Award for privacy-preserving visual localization; Seoyeon, Seungjun, and Jinho earned the Undergraduate Presidential Research Award for continual learning, supervised by François Rameau and Byungkon Kang; and Daniel and Moonkyu received the Computer Science Department Research Award for multi-agent navigation."
+  image: /assets/images/news/suny-korea-research-awards-2026.jpg
+  image_alt: "Award winners at the 2026 SUNY Korea Research Challenge"
 - date: "2026-10-16"
   display_date: "16 OCT 2026"
   category: Publication
