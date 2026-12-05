@@ -1,3 +1,11 @@
+- date: "2026-12-05"
+  display_date: "05 DEC 2026"
+  category: Publication
+  title: "SceneBench accepted to 3DV 2027"
+  details: "Our paper, “SceneBench: A Hierarchical Benchmark for Vision-Language Understanding of 3D Scenes,” has been accepted to the International Conference on 3D Vision (3DV 2027). Developed in collaboration with NAAMII, SceneBench tests how well vision-language models understand and reason about 3D scenes. Congratulations to the entire team!"
+  image: /assets/images/news/3dv-2027.png
+  image_alt: "3DV 2027 conference banner with the Thessaloniki skyline"
+  link: https://3dvconf.github.io/2027/
 - date: "2026-11-18"
   display_date: "18 NOV 2026"
   category: Recognition

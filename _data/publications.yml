@@ -1,4 +1,14 @@
 - year: 2027
+  date: "2027-04-06"
+  type: Conference
+  venue: 3DV
+  title: 'SceneBench: A Hierarchical Benchmark for Vision-Language Understanding of 3D Scenes'
+  authors: Anubhav Khanal, Prabigya Acharya, Roshni Poudel, Sujan Kapali, Bigyan Bhatta, Pramish Paudel, Francois Rameau, Danda Pani Paudel
+  link: https://arxiv.org/abs/2609.16233
+  venue_full: International Conference on 3D Vision
+  image: /assets/images/publications/scenebench.png
+  image_alt: "SceneBench overview with an annotated indoor scene, example questions, and a breakdown of benchmark tasks"
+- year: 2027
   date: "2027-01-04"
   type: Conference
   venue: WACV
