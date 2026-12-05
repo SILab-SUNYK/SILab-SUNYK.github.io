@@ -1,5 +1,12 @@
 - date: "2026-12-05"
   display_date: "05 DEC 2026"
+  category: Grant
+  title: "SIL and NAAMII receive NRF mobility grant"
+  details: "Our joint project with NAAMII, “Hierarchical 3D Spatial Reasoning,” was selected for Korea’s NRF International Mobility Program. The grant will support exchanges between SUNY Korea and NAAMII to develop 3D datasets and benchmarks for vision-language models that reason about objects, rooms, and entire scenes."
+  image: /assets/images/news/nrf-mobility-grant.png
+  image_alt: "National Research Foundation of Korea logo"
+- date: "2026-12-05"
+  display_date: "05 DEC 2026"
   category: Publication
   title: "SceneBench accepted to 3DV 2027"
   details: "Our paper, “SceneBench: A Hierarchical Benchmark for Vision-Language Understanding of 3D Scenes,” has been accepted to the International Conference on 3D Vision (3DV 2027). Developed in collaboration with NAAMII, SceneBench tests how well vision-language models understand and reason about 3D scenes. Congratulations to the entire team!"
